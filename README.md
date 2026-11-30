@@ -16,32 +16,6 @@ O DescarteCerto orienta sobre descarte de eletronicos, pilhas, oleo de cozinha e
 - Formulario para sugestao de pontos, salvo **apenas localmente**.
 - Testes automatizados das regras de busca e filtro em `test/data_test.dart`.
 
-## Como executar no VS Code
-
-> Abra a pasta do projeto que contem `pubspec.yaml`.
-
-```powershell
-flutter doctor
-flutter pub get
-flutter run -d chrome
-```
-
-Se ainda nao existirem as pastas `android` ou `web`:
-
-```powershell
-flutter create --platforms=android,web .
-flutter pub get
-flutter run -d chrome
-```
-
-Testes:
-
-```powershell
-flutter test
-flutter analyze
-```
-
-O Flutter SDK nao estava disponivel no ambiente em que este pacote foi preparado, por isso os comandos acima **precisam ser executados no seu PC**. Nao afirme que os testes passaram antes de executa-los.
 
 ## Fontes dos pontos
 
@@ -65,8 +39,4 @@ As informacoes devem ser reconfirmadas antes do uso publico. A categoria **Movei
 - `test/data_test.dart`: testes das regras de busca.
 - `pubspec.yaml`: dependencias do projeto.
 
-## Entrega final
 
-Prazo do PDF: **01/12/2026**. Anexar no Classroom: documentos do planejamento/idealizacao, link do GitHub, arquivos da apresentacao e video de ate 3 minutos. Todos os integrantes devem marcar a atividade como entregue.
-
-Repositorio: https://github.com/JoniL-W/descartecerto
